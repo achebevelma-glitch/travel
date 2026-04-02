@@ -112,3 +112,11 @@ body{
     text-decoration: none;
     color: #b8e4e1;
 }
+.go{
+    text-decoration: none;
+    color: black;
+    margin-top: 50px;
+    background: white;
+    border-radius: 10px;
+    
+}
