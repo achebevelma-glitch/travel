@@ -20,26 +20,46 @@
         <div class="account">
         <h5>Create Account</h5>
         <div class="icons">
-        <button class="gog"><img src="images/google.png" alt="google.png" class="gg"><a href="#">Sign in with Google</a></button>
-        <button class="fob"><img src="images/facebook.png" alt="facebook.png" class="fb"><a href="#">Sign in with Facebook</a></button>
-        </div>
-        <span class="divider">-- OR --</span>
-        <form class="form">
+    <!-- Use onclick for JavaScript or wrap in a link -->
+    <button class="gog" onclick="window.location.href='https://google.com'">
+        <img src="images/google.png" alt="google" class="gg">
+        <span>Sign in with Google</span>
+    </button>
+    
+    <button class="fob" onclick="window.location.href='https://facebook.com'">
+        <img src="images/facebook.png" alt="facebook" class="fb">
+        <span>Sign in with Facebook</span>
+    </button>
+</div>
 
+        <span class="divider">-- OR --</span>
+        <form class="form" id="form">
+            
+
+            <div class="name" id="Username">
             <label>Username</label>
-            <input type="text" required class="usn"><br><br>
+            <input type="text" required class="usn" ><br><br>
+            </div>
+
+            <div class="email" id="email">
             <label >Email</label><br>
-            <input type="email" required class="eml"><br><br>
+            <input type="email" required class="eml" ><br><br>
+            </div>
+
+            <div class="password" id="password">
             <label>Password</label>
-            <input type="password" required  class="pswd"><br><br>
+            <input type="password" required  class="pswd" ><br><br>
+            </div>
             
         </form>
-        <button class="btn">Create Account</button>
+        <button class="btn" id="create-btn">Create Account</button>
         <p class="log">Already have an account?<a href="#">Login</a></p>
         
         </div>
         
     </div>
      <a class="go" href="landing.html">Go to </a>
+
+     <script src="js/script.js"></script>
 </body>
 </html>
