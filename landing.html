@@ -24,15 +24,34 @@
             <button class="btn">Sign up</button>
         </nav>
         <div class="main-content">
-            <div class="content">
+         <div class="content">
     <h4>BEST DESTINATIONS AROUND THE WORLD</h4>
     <h3>Travel,enjoy and live a new <br>and full life</h3>
     <p> Build Wicket longer admire do barton vanity <br>itself do in it.
     Preferred to sportsmen it <br>engrossed listening.
     Park gate sell they west hard the. </p>
     
-    <button class="primary-btn">Find Out more</button>
-    <button class="play-btn"> ▶</button><span>Play Demo</span>
+    <button id="findOutMore" class="primary-btn">Find Out more</button>
+    <button id="playDemo"  class="play-btn"> ▶</button><span>Play Demo</span>
+
+  
+
+<!-- The Video Modal -->
+<div id="videoModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="video-container">
+            <!-- Replace 'VIDEO_ID' with your actual YouTube video ID -->
+            <iframe id="videoPlayer" 
+                    src="https://youtube.com" 
+                    frameborder="0" 
+                    allow="autoplay; encrypted-media" 
+                    allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+
     
     </div>
     <div class="img">
@@ -112,15 +131,16 @@
           <div class="newsletter-form">
             <div class="email-input">
               <span>✉</span>
-              <input type="email" placeholder="Your email" />
+              <input type="email" placeholder="Your email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+    title="Please enter a valid email address (e.g., name@example.com)" />
             </div>
             <button class="btn-subscribe">Subscribe</button>
           </div>
         </div>
       </section>
 
-      <footer>
-        <div class="footer-brand" id="contacts">
+      <footer class="contacts"  id="contacts">
+        <div class="footer-brand">
           <div class="logo">travel.</div>
           <p>Book your trip in minute, get full Control for much longer.</p>
         </div>
@@ -145,6 +165,6 @@
       </footer>
 
     </div>
-    <script src="js/script.js"></script>
+    <script src="js/landing.js"></script>
 </body>
 </html>
