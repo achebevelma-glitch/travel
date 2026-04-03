@@ -15,7 +15,7 @@ body{
     display: flex;
     gap: 100px;
     width: 900px;
-    height: 500px;
+    height: 550px;
     
 
 }
@@ -51,6 +51,34 @@ body{
     font-size: 12px;
     padding-left: 10px;
 }
+.gog{
+     flex: 1; /* Makes them equal width */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+.fob{
+     flex: 1; /* Makes them equal width */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
 .gog:hover{
    background :#b8e4e1;
 }
@@ -78,18 +106,56 @@ body{
     margin-bottom: 20px;
     margin-top: 30px;
 }
-.usn{
-    width: 400px;
-    height: 30px;
+
+.password {
+    position: relative;
+    width: 400px; 
+    margin: 10px 0;
 }
-.eml{
-    width: 400px;
-    height: 30px;
+
+.password input {
+    width: 100%;
+    padding: 10px 40px 10px 10px; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
 }
-.pswd{
-    width: 400px;
-    height: 30px;
+
+
+.name{
+    position: relative;
+    width: 400px; 
+    margin: 10px 0;
 }
+
+.name input{
+    width: 100%;
+    padding: 10px 40px 10px 10px; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.email{
+    position: relative;
+    width: 400px; 
+    margin: 10px 0;
+}
+.email input{
+    width: 100%;
+    padding: 10px 40px 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+}
+/* Styles the input when the browser detects it's invalid */
+input:invalid:not(:placeholder-shown) {
+    border: 2px solid #fff;
+    background-color: #fff5f5;
+}
+
+/* Styles the input when it's valid */
+input:valid {
+    border: 2px solid #2ecc71;
+}
+
 .btn{
     width: 300px;
     background: #7fcec8;
@@ -114,9 +180,13 @@ body{
 }
 .go{
     text-decoration: none;
-    color: black;
+    color: #fff;
     margin-top: 50px;
-    background: white;
+    background: #000;
     border-radius: 10px;
+    width: 70px;
+    display: inline-block;
+    height: 40px;
+    padding: 10px;
     
 }
