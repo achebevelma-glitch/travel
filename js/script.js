@@ -2,7 +2,9 @@
 const createBtn = document.getElementById('create-btn'); 
 const usernameInput = document.querySelector('.usn');    
 const emailInput = document.querySelector('.eml');       
-const passwordInput = document.querySelector('.pswd');    
+const passwordInput = document.querySelector('.pswd');  
+
+getProducts()
 
 createBtn.addEventListener('click', (e) => {
     
@@ -48,3 +50,19 @@ googleBtn.addEventListener('click', () => {
 facebookBtn.addEventListener('click', () => {
     console.log("Redirecting to Facebook Auth...");
 });
+
+async function getProducts(){
+    try{
+        const response = await fetch('http://127.0.0.1:8000/products/')
+        const data = await response.json()
+    
+        let productsDiv = document.getElementById("products")
+        data.map((e)=>{
+            productsDiv.innerHTML += `<div><strong>${ e?.name}</strong></div>:<div><strong>${ e?.price}</strong></div>
+            `
+        })
+        console.log('Products +++++', data)
+    }catch(e){
+        console.log('Error from the server',e)
+    }
+}
